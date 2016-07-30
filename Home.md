@@ -2,15 +2,15 @@ muShroomMapper [Demo/Walkthrough](https://www.youtube.com/watch?v=EiFNguKaeNY) a
 
 MINT primitives/modules currently implemented in MM/UCF:
 
-* port
+* Port
 
-* channel
+* Channel
 
-* bank
+* Bank
 
-* ymixer (2:1 tree)
+* Y Mixer (2:1 Tree)
 
-* mixer (serpentine mixer)
+* Serpentine Mixer (Mixer)
 
 * 3DValve
 
