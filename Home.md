@@ -18,4 +18,4 @@ MINT primitives/modules currently implemented in MM/UCF:
 
 * Node
 
-(more to come, all mint primitives _should_ be able to be implemented)
+(more to come, all MINT primitives _should_ be able to be implemented)
