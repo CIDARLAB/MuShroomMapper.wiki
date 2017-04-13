@@ -18,4 +18,8 @@ MINT primitives/modules currently implemented in MM/UCF:
 
 * Node
 
+* Cell Trap (long)
+
+* Vulcan PCR Module on-chip Integrated Element
+
 (more to come, all MINT primitives _should_ be able to be implemented)
