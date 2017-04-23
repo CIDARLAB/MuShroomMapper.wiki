@@ -1,9 +1,10 @@
 From Command Line:
 
-Build and run the JAR file with the dependencies as so: 
+Run the JAR file with the dependencies as so: 
 
 *java -jar MuShroomMapper-jar-with-dependencies.jar -l {lfr filename}.v -u {ucf filename}.json*
 
+This method will output a .uf file for Fluigi Place and Route
 
 From IDE ([Netbeans](https://netbeans.org/downloads/) preferred):
 
@@ -15,3 +16,4 @@ From IDE ([Netbeans](https://netbeans.org/downloads/) preferred):
 
 4.) Run MM using DebugMain.java (not Main.java) as the main class.
 
+This method will output a .uf file, as well as run Fluigi Place and Route with this file and the .ini specified, and output to MuShroomMapper/muShroomMapper/output/
